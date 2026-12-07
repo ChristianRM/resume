@@ -28,7 +28,7 @@
     - **Exportación y Verificación Automatizada**: Debe ser reproducible y exportable a PDF (vía Playwright / Chrome Headless con `@page { size: letter; margin: 0; }` y `printBackground: true`), verificando programáticamente que el PDF resultante no exceda 1 sola página y que su contenido de texto sea extraíble y legible.
 12. Diferenciación de Versiones por Mercado (EE.UU. vs. México) y Escaneabilidad:
     - **Versión EE.UU. (`main` / `ai-mobile-dev` y ramas `feat/*` para vacantes en EE.UU.)**:
-      - Incluir el badge de autorización laboral (`Work Auth: TN Visa Eligible (USMCA) • No H-1B Lottery Required`) y la ubicación con disponibilidad de reubicación (`Texas (Immediate Relocation) • Coahuila, MX`).
+      - Incluir obligatoriamente el badge de autorización laboral (`Work Auth: TN Visa Eligible (USMCA) • No H-1B Lottery Required`) y la ubicación con disponibilidad de reubicación (`Texas (Immediate Relocation) • Coahuila, MX`) para evitar descartes automáticos por patrocinio H-1B.
       - Archivo PDF base: `Christian_Rincon_Resume.pdf` (o nombre específico de la vacante).
     - **Versión México (`feat/mexico-en` y variantes para vacantes en México)**:
       - Redacción en inglés americano profesional por defecto (salvo solicitud explícita en español).
@@ -36,4 +36,5 @@
       - **Sin ubicación geográfica ni reubicación**: En México se busca modalidad estrictamente remota; omitir por completo la línea de ubicación (ciudad/estado) del header para mantener un bloque de contacto limpio.
       - Incluir dominio de idiomas en Skills (`Spoken Languages: English (Professional Fluency), Spanish (Native).`).
       - Archivo PDF dedicado: `Christian_Rincon_Resume_MX.pdf`.
+    - **Control de aislamiento entre versiones**: Antes de hacer commit en `ai-mobile-dev`, `main` o `feat/mexico-en`, verificar mediante `pypdf` y `git diff` que la versión de EE.UU. conserve `TN Visa` y `Texas` y que la versión de México los omita por completo sin contaminación cruzada entre ramas.
     - **Escaneabilidad para Hiring Managers**: En todos los bullets de `EXPERIENCE` y `PROJECTS`, resaltar en negrita (`<strong>`) las tecnologías clave, patrones de arquitectura e impacto relevante para facilitar la lectura rápida.
