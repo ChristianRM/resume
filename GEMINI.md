@@ -33,7 +33,7 @@
     - **Versión México (`feat/mexico-en` y variantes para vacantes en México)**:
       - Redacción en inglés americano profesional por defecto (salvo solicitud explícita en español).
       - **Sin menciones de visa ni reubicación a EE.UU.**: Eliminar por completo TN Visa, USMCA, H-1B y referencias a Texas.
-      - **Modalidad estrictamente remota**: En México no se busca reubicación ni esquemas presenciales; usar `Coahuila, Mexico (Remote Only)`.
+      - **Sin ubicación geográfica ni reubicación**: En México se busca modalidad estrictamente remota; omitir por completo la línea de ubicación (ciudad/estado) del header para mantener un bloque de contacto limpio.
       - Incluir dominio de idiomas en Skills (`Spoken Languages: English (Professional Fluency), Spanish (Native).`).
       - Archivo PDF dedicado: `Christian_Rincon_Resume_MX.pdf`.
     - **Escaneabilidad para Hiring Managers**: En todos los bullets de `EXPERIENCE` y `PROJECTS`, resaltar en negrita (`<strong>`) las tecnologías clave, patrones de arquitectura e impacto relevante para facilitar la lectura rápida.
