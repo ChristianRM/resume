@@ -26,3 +26,14 @@
     - **Capa de Texto Parseable**: El PDF generado debe contener una capa de texto nativa, 100% seleccionable y copiable. Queda prohibido rasterizar texto, usar canvas o fuentes de iconos que sustituyan o corrompan caracteres textuales.
     - **Estructura Semántica para Parsers**: Utilizar etiquetas HTML5 estándar (`<header>`, `<main>`, `<section>`, `<h1>`-`<h3>`, `<p>`, `<ul>`, `<li>`, `<a>`) y codificación UTF-8, asegurando que los parsers automáticos de ATS y lectores de PDF extraigan el contenido en orden secuencial lógico sin caracteres extraños.
     - **Exportación y Verificación Automatizada**: Debe ser reproducible y exportable a PDF (vía Playwright / Chrome Headless con `@page { size: letter; margin: 0; }` y `printBackground: true`), verificando programáticamente que el PDF resultante no exceda 1 sola página y que su contenido de texto sea extraíble y legible.
+12. Diferenciación de Versiones por Mercado (EE.UU. vs. México) y Escaneabilidad:
+    - **Versión EE.UU. (`main` / `ai-mobile-dev` y ramas `feat/*` para vacantes en EE.UU.)**:
+      - Incluir el badge de autorización laboral (`Work Auth: TN Visa Eligible (USMCA) • No H-1B Lottery Required`) y la ubicación con disponibilidad de reubicación (`Texas (Immediate Relocation) • Coahuila, MX`).
+      - Archivo PDF base: `Christian_Rincon_Resume.pdf` (o nombre específico de la vacante).
+    - **Versión México (`feat/mexico-en` y variantes para vacantes en México)**:
+      - Redacción en inglés americano profesional por defecto (salvo solicitud explícita en español).
+      - **Sin menciones de visa ni reubicación a EE.UU.**: Eliminar por completo TN Visa, USMCA, H-1B y referencias a Texas.
+      - **Modalidad estrictamente remota**: En México no se busca reubicación ni esquemas presenciales; usar `Coahuila, Mexico (Remote Only)`.
+      - Incluir dominio de idiomas en Skills (`Spoken Languages: English (Professional Fluency), Spanish (Native).`).
+      - Archivo PDF dedicado: `Christian_Rincon_Resume_MX.pdf`.
+    - **Escaneabilidad para Hiring Managers**: En todos los bullets de `EXPERIENCE` y `PROJECTS`, resaltar en negrita (`<strong>`) las tecnologías clave, patrones de arquitectura e impacto relevante para facilitar la lectura rápida.
