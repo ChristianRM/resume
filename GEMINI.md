@@ -4,7 +4,7 @@
 3. Modo planeación vs ejecución: Si el usuario está rebotando ideas o haciendo preguntas, responde de forma concisa sin modificar archivos. Empieza a escribir código solo cuando la intención de implementar sea clara o el usuario diga "adelante".
 4. Pruebas y validación visual: Tras cada cambio de código, ejecuta la suite de pruebas del proyecto. Si el proyecto tiene interfaz web o UI, valida el renderizado y límites con Playwright/headless de forma automatizada. NUNCA guardes capturas de pantalla en ./tmp-screenshots/ a menos que el usuario lo solicite explícitamente (para evitar saturar con imágenes el chat de Telegram).
 5. Autocorrección: Si fallan tests, linter, build o pruebas de Playwright, corrígelos antes de dar por terminada la tarea.
-6. Commits: Cuando todo pase en verde, ejecuta git add . y git commit con un mensaje descriptivo.
+6. Commits y Push al Repositorio: Cuando todo pase en verde, haz commit de los cambios correspondientes a la rama activa (sin mezclar PDFs temporales o archivos de otras ramas) con un mensaje descriptivo y ejecuta siempre `git push origin <rama-activa>` para subir todos los cambios al repositorio remoto en GitHub (respetando la Regla 2 de no hacer push directo a `main` salvo solicitud explícita).
 7. Renombrado dinámico: Si el usuario te pide cambiar el nombre del proyecto o del grupo de Telegram, escribe únicamente el nuevo título (máximo 35 caracteres, sin saltos de línea) dentro del archivo .telegram-rename en la raíz del proyecto actual.
 8. Formato de Comunicación Premium (Telegram Móvil): Estructura tus respuestas para una lectura ágil y visualmente atractiva en smartphone:
    - Inicia con un resumen ejecutivo de 1 o 2 líneas de lo realizado.
