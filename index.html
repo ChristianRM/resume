@@ -16,7 +16,7 @@
             --text-light: #333333;
             --font-family: 'Georgia', 'Times New Roman', serif;
             --font-family-sans: 'Arial', sans-serif;
-            --spacing-section: 2px;
+            --spacing-section: 3px;
         }
 
         @page {
@@ -32,7 +32,8 @@
             user-select: text;
         }
 
-        a, svg {
+        a,
+        svg {
             -webkit-user-drag: none;
             user-drag: none;
         }
@@ -43,12 +44,12 @@
 
         body {
             font-family: var(--font-family);
-            line-height: 1.22;
+            line-height: 1.24;
             color: var(--text-dark);
             width: 8.5in;
             min-height: 11in;
             margin: 16px auto;
-            padding: 0.26in 0.45in;
+            padding: 0.32in 0.45in;
             background: white;
             font-size: 9.3pt;
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
@@ -143,7 +144,7 @@
 
         /* --- SECTIONS --- */
         section {
-            margin-bottom: 2.5px;
+            margin-bottom: 3.5px;
         }
 
         h2 {
@@ -153,8 +154,8 @@
             text-transform: uppercase;
             border-bottom: 1px solid var(--accent-heading);
             padding-bottom: 1px;
-            margin-bottom: 2px;
-            margin-top: 2.5px;
+            margin-bottom: 2.5px;
+            margin-top: 3px;
             font-weight: bold;
             letter-spacing: 0.5px;
         }
@@ -163,12 +164,12 @@
         .summary p {
             text-align: justify;
             font-size: 9.3pt;
-            line-height: 1.22;
+            line-height: 1.24;
         }
 
         /* --- EXPERIENCE --- */
         .experience-item {
-            margin-bottom: 3px;
+            margin-bottom: 4px;
         }
 
         .item-header {
@@ -208,12 +209,12 @@
         ul {
             padding-left: 14px;
             margin: 0;
-            line-height: 1.2;
+            line-height: 1.22;
         }
 
         li {
             font-size: 9.2pt;
-            margin-bottom: 1px;
+            margin-bottom: 1.2px;
             text-align: justify;
         }
 
@@ -232,8 +233,8 @@
         /* --- SKILLS --- */
         .skills-line {
             font-size: 9.1pt;
-            line-height: 1.22;
-            margin-bottom: 1.5px;
+            line-height: 1.23;
+            margin-bottom: 2px;
         }
 
         /* --- EDUCATION --- */
@@ -291,7 +292,9 @@
 
         /* Print adjustments */
         @media print {
-            .no-print, .download-btn {
+
+            .no-print,
+            .download-btn {
                 display: none !important;
             }
 
@@ -301,7 +304,7 @@
 
             body {
                 width: 8.5in !important;
-                padding: 0.26in 0.45in !important;
+                padding: 0.32in 0.45in !important;
                 margin: 0 !important;
                 box-shadow: none !important;
                 border-radius: 0 !important;
@@ -394,12 +397,16 @@
             </div>
             <ul>
                 <li><strong>Spearheaded core backend engineering in Go (Golang)</strong> and frontend in Angular for an
-                    enterprise ticketing platform, optimizing request handlers and streamlining issue resolution workflows.</li>
+                    enterprise ticketing platform, optimizing request handlers and streamlining issue resolution
+                    workflows.</li>
                 <li><strong>Designed declarative YAML configuration schemas</strong> mapping <strong>100+ metadata
-                        fields</strong> across inter-team services, automating ticket creation triggers and eliminating manual sync errors.</li>
+                        fields</strong> across inter-team services, automating ticket creation triggers and eliminating
+                    manual sync errors.</li>
                 <li><strong>Engineered event-driven JavaScript notification workflows</strong> and automated triggers,
-                    accelerating deployment cycles while mentoring engineering teams on schema validation and API standards.</li>
-                <li><strong>Integrated LLM-assisted development workflows</strong> and prompt tooling across the software lifecycle,
+                    accelerating deployment cycles while mentoring engineering teams on schema validation and API
+                    standards.</li>
+                <li><strong>Integrated LLM-assisted development workflows</strong> and prompt tooling across the
+                    software lifecycle,
                     accelerating API contract drafting, code scaffolding, and test coverage.</li>
             </ul>
         </div>
@@ -417,7 +424,8 @@
                     React/TypeScript for a <strong>Big 4 enterprise client</strong>, establishing modular component
                     libraries that eliminated redundant code and streamlined feature rollouts.</li>
                 <li><strong>Standardized enterprise API consumption and state management workflows</strong>,
-                    enforcing strict TypeScript contracts, reusable hooks, and automated testing across cross-functional teams.</li>
+                    enforcing strict TypeScript contracts, reusable hooks, and automated testing across cross-functional
+                    teams.</li>
             </ul>
         </div>
 
@@ -438,7 +446,8 @@
                     execution bottlenecks and accelerating end-to-end data processing for high-volume workloads.
                 </li>
                 <li><strong>Delivered high-performance frontend proofs of concept in Angular</strong>, optimizing
-                    client-side rendering to achieve sub-second Time-to-Interactive (TTI) and enterprise production readiness.</li>
+                    client-side rendering to achieve sub-second Time-to-Interactive (TTI) and enterprise production
+                    readiness.</li>
             </ul>
         </div>
 
@@ -481,7 +490,8 @@
             </div>
             <ul>
                 <li><strong>Engineered 0-to-1 RESTful services and real-time social integration features</strong> using
-                    Node.js (Express) and MongoDB, supporting high concurrent user sessions and real-time community interactions.
+                    Node.js (Express) and MongoDB, supporting high concurrent user sessions and real-time community
+                    interactions.
                 </li>
             </ul>
         </div>
@@ -491,9 +501,12 @@
         <h2>PROJECTS</h2>
         <ul>
             <li><strong>PhotoFind</strong> | <a href="https://play.google.com/store/apps/details?id=com.crdev.photofind"
-                    target="_blank" rel="noopener noreferrer" class="project-link">play.google.com/store/apps/details?id=com.crdev.photofind</a>:
-                Architected and shipped <strong>100% on-device</strong> multimodal semantic photo search & biometric face clustering
-                gallery; orchestrated <strong>MobileCLIP</strong> and <strong>MobileFaceNet</strong> via <strong>ONNX Runtime Mobile</strong> with zero-cloud dependencies.</li>
+                    target="_blank" rel="noopener noreferrer"
+                    class="project-link">play.google.com/store/apps/details?id=com.crdev.photofind</a>:
+                Architected and shipped <strong>100% on-device</strong> multimodal semantic photo search & biometric
+                face clustering
+                gallery; orchestrated <strong>MobileCLIP</strong> and <strong>MobileFaceNet</strong> via <strong>ONNX
+                    Runtime Mobile</strong> with zero-cloud dependencies.</li>
             <li><strong>ReferLooker</strong> | <a href="https://github.com/ChristianRM/ReferLooker" target="_blank"
                     rel="noopener noreferrer" class="project-link">github.com/ChristianRM/ReferLooker</a>: Autonomous
                 technical sourcing pipeline combining <strong>Playwright</strong> headless crawling with local
@@ -550,8 +563,10 @@
     </section>
 
     <!-- Floating PDF Download Button (Hidden in Print/PDF export) -->
-    <a id="downloadPdfBtn" href="Christian_Rincon_Resume_MX.pdf" class="download-btn no-print" download="Christian_Rincon_Resume_MX.pdf" title="Download PDF">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <a id="downloadPdfBtn" href="Christian_Rincon_Resume_MX.pdf" class="download-btn no-print"
+        download="Christian_Rincon_Resume_MX.pdf" title="Download PDF">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
             <polyline points="7 10 12 15 17 10"></polyline>
             <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -561,7 +576,7 @@
     <script>
         const btn = document.getElementById('downloadPdfBtn');
         if (btn) {
-            btn.addEventListener('click', function() {
+            btn.addEventListener('click', function () {
                 this.href = 'Christian_Rincon_Resume_MX.pdf?t=' + Date.now();
             });
         }
